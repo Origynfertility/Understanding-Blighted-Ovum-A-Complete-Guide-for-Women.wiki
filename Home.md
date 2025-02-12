@@ -1,6 +1,4 @@
-Welcome to the Understanding-Blighted-Ovum-A-Complete-Guide-for-Women wiki!
-
-What is a Blighted Ovum?
+What is a  [Blighted Ovum ?](https://www.origynivf.com/blighted-ovum-causes-symptoms-and-treatment/)
 
 A blighted ovum, also known as an anembryonic pregnancy, happens when a fertilized egg attaches to the uterine wall but doesn’t develop into an embryo. It’s one of the most common causes of early pregnancy loss, often occurring before a woman even realizes she’s pregnant.
 
